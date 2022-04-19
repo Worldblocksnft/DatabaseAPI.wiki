@@ -7,6 +7,7 @@ SqlClient sqlClient = new SqlClient([plugin],
                                     [database name], 
                                     [database username], 
                                     [database password]);
+
 PlayerDataHandler handler = new PlayerDataHandler(sqlClient, 
                                                   [string table name for player data]);
 ``` 
