@@ -11,7 +11,7 @@ To shade this API, you must include the repository, the dependency as shown as w
 <dependency>
     <groupId>com.github.Worldblocksnft</groupId>
     <artifactId>DatabaseAPI</artifactId>
-    <version>release</version>
+    <version>main</version>
 </dependency>
 ```
 ```xml
