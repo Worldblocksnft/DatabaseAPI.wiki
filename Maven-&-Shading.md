@@ -20,6 +20,7 @@ To shade this API, you must include the repository, the dependency as shown as w
     <artifactId>DatabaseAPI</artifactId>
     <version>release</version>
 </dependency>
+```
 ```xml
 <plugin>
      <groupId>org.apache.maven.plugins</groupId>
