@@ -1,6 +1,7 @@
 This page covers details about how the playerdata handler works in the Database API. \
 First, you have to instantiate the playerdata handler, preferably make this a global var in the main class. 
 ```java
+//SQL Client which auto-reconnects, takes Bukkit plugin info & Postgres data.
 SqlClient sqlClient = new SqlClient([plugin], 
                                     [database ip], 
                                     [int port], 
@@ -8,6 +9,7 @@ SqlClient sqlClient = new SqlClient([plugin],
                                     [database username], 
                                     [database password]);
 
+//Caches values associated with players UUID.
 PlayerDataHandler handler = new PlayerDataHandler(sqlClient, 
                                                   [string table name for player data]);
 ``` 
