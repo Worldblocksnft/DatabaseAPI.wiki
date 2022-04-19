@@ -24,6 +24,7 @@ sqlClient.insertData(
       "example",
       new PostgresData("uuid", UUID.randomUUID())
 );
+```
 **Checking if a Key Exists In A Column**
 ```java
 sqlClient.keyExists("table name", "column id", "column value to check");
