@@ -1,7 +1,7 @@
 This section of the Wiki covers the maven details for this API. \
 Jitpack currently isn't compatible with Java 18 built apis. So you'll have to put it into your local maven directory. \
 To shade this API, you must include the repository, the dependency as shown as well as the shade plugin settings. \
-**ALTERNATIVELY: You can run this plugin locally, and use DatabaseAPI.getInstance() and DatabaseAPI.instantiateGlobally() to use it.**
+**ALTERNATIVELY: You can run this plugin locally, and use DatabaseAPI.getInstance() and DatabaseAPI.instantiateGlobally() to use it.** \
 [![](https://jitpack.io/v/Worldblocksnft/DatabaseAPI.svg)](https://jitpack.io/#Worldblocksnft/DatabaseAPI)
 ```xml
 <repository>
