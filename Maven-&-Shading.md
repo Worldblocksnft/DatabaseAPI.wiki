@@ -14,3 +14,40 @@ To shade this API, you must include the repository, the dependency as shown as w
     <version>release</version>
 </dependency>
 ```
+```xml
+<dependency>
+    <groupId>com.github.Worldblocksnft</groupId>
+    <artifactId>DatabaseAPI</artifactId>
+    <version>release</version>
+</dependency>
+```xml
+<plugin>
+     <groupId>org.apache.maven.plugins</groupId>
+     <artifactId>maven-shade-plugin</artifactId>
+     <version>3.2.4</version>
+     <configuration>
+         <relocations>
+              <relocation>
+                   <pattern>net.worldblocks.libs</pattern>
+                   <shadedPattern>[enter location here]</shadedPattern>
+              </relocation>
+         </relocations>
+         <artifactSet>
+              <includes>
+                   <include>**</include>
+              </includes>
+         </artifactSet>
+     </configuration>
+     <executions>
+         <execution>
+             <phase>package</phase>
+                 <goals>
+                      <goal>shade</goal>
+                 </goals>
+                 <configuration>
+                     <createDependencyReducedPom>false</createDependencyReducedPom>
+                 </configuration>
+         </execution>
+    </executions>
+</plugin>
+```
