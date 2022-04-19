@@ -31,5 +31,9 @@ sqlClient.keyExists("table name", "column id", "column value to check");
 ```
 **Updating Data (Key Does Exist)**
 ```java
-sqlClient.updateData("primary key table name", "primary key data value", "table name", new PostgresData(key, data), new PostgresData(key, data));
+sqlClient.updateData("primary key table name", 
+                     "primary key data value", 
+                     "table name", 
+                     new PostgresData(key, data), 
+                     new PostgresData(key, data));
 ```
