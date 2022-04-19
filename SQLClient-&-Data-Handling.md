@@ -1,4 +1,4 @@
-The API features a number of methods for handling data. \
+The API features a number of methods for handling data.
 
 ***
 
