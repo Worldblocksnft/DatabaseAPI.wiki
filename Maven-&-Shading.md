@@ -15,13 +15,6 @@ To shade this API, you must include the repository, the dependency as shown as w
 </dependency>
 ```
 ```xml
-<dependency>
-    <groupId>com.github.Worldblocksnft</groupId>
-    <artifactId>DatabaseAPI</artifactId>
-    <version>release</version>
-</dependency>
-```
-```xml
 <plugin>
      <groupId>org.apache.maven.plugins</groupId>
      <artifactId>maven-shade-plugin</artifactId>
