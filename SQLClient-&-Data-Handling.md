@@ -37,3 +37,41 @@ sqlClient.updateData("primary key table name",
                      new PostgresData(key, data), 
                      new PostgresData(key, data));
 ```
+**Deleting Data**
+```java
+sqlClient.deleteData(
+      "table name",
+      "column name",
+      "column key to delete"
+);
+```
+**Fetching Data**
+```java
+//Returns a list of all strings in the uuid table
+List<String> data = sqlClient.fetchData(
+      "example",
+      "uuid"
+);
+
+//Returns the data column of a specific uuid.
+List<String> data = sqlClient.fetchData(
+       "example",
+       "uuid",
+       new PostgresRequirement("uuid", "player uuid")
+);
+```
+**Fetching Multiple Data Points At Once (Also Works with PostgresRequirement)**
+```java
+//Returns the postgres row uuid and data, the keys are available inside of those objects.
+List<PostgresRow> multiData = sqlClient.fetchDataMultiple(
+        "example",
+        new String[]{"uuid", "data"}
+);
+
+//Does the same, but now with a requirement on the uuid column value.
+List<PostgresRow> multiData = sqlClient.fetchDataMultiple(
+        "example",
+        new String[]{"uuid", "data"}
+        new PostgresRequirement("uuid", "player uuid")
+);
+```
