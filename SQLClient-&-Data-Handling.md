@@ -1,4 +1,7 @@
 The API features a number of methods for handling data. \
+
+***
+
 **Instantiating the SQL Client** \
 _It is recommended to make the SQL client a global variable, so it only needs to be instantiated once._
 ```java
